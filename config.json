@@ -1,9 +1,8 @@
 {
   "detector": "venue_date",
-  "movie": "Avengers: Doomsday",
-  "requested_date": "20261217",
-  "venue_code": "RAKK",
-  "venue_label": "Rakki Cinemas: OMR, Kelambakkam",
-  "url_template": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526287/{date}",
-  "min_references": 10
+  "movie": "Dune: Part Three (IMAX 2D)",
+  "requested_date": "20261222",
+  "venue_code": "INPR",
+  "venue_label": "INOX: LUXE Phoenix Market City, Velachery",
+  "url_template": "https://in.bookmyshow.com/movies/chennai/dune-part-three/buytickets/ET00526290/{date}"
 }
