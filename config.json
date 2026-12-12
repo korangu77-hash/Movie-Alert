@@ -1,7 +1,7 @@
 {
   "detector": "venue_date",
   "movie": "Dune: Part Three (IMAX 2D)",
-  "requested_date": "20261222",
+  "requested_date": "20261220",
   "venue_code": "INPR",
   "venue_label": "INOX: LUXE Phoenix Market City, Velachery",
   "url_template": "https://in.bookmyshow.com/movies/chennai/dune-part-three/buytickets/ET00526290/{date}"
